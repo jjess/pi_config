@@ -1,0 +1,48 @@
+{
+  "providers": {
+
+    "tabby": {
+      "baseUrl": "http://192.168.0.105:5000/v1",
+      "api": "openai-completions",
+      "apiKey": "xxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "maxTokensField": "max_tokens"
+      },
+      "models": [
+        {
+          "id": "Qwen4-35B-16GB",
+          "reasoning": true,
+          // solo los niveles que admite la plantilla de Qwen4
+          "thinkingLevelMap": {
+            "off": "off",
+            "minimal": null,
+            "low": "low",
+            "medium": null,
+            "high": "high",
+            "xhigh": "xhigh"
+          },
+          "contextWindow": 131072,
+          // antes:
+          // "maxTokens": 8192
+          //"maxTokens": 16384
+          "maxTokens": 32768
+          //"maxTokens": 65535
+        }
+      ]
+    },
+
+    "llama-cpp": {
+      "baseUrl": "http://192.168.0.105:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "xxxx",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false
+      },
+      "models": [
+        { "id": "KAT-Coder-V2.5-Dev-APEX-dynamic-v2" }
+      ]
+    }
+  }
+}
