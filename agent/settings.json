@@ -1,0 +1,35 @@
+{
+  "lastChangelogVersion": "1.10.0",
+  "skills": [
+    "~/.pi/agent/skills/"
+  ],
+  "quietStartup": false,
+  "hideThinkingBlock": true,
+
+  "modelThinkingLevels": {
+    "tabby/Qwen4-35B-16GB": "xhigh"
+  },
+
+  "theme": "light",
+  "packages": [
+    "npm:awesome-pi-themes",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:pi-web-access",
+    "npm:pi-mcp-adapter",
+    "npm:pi-subagents",
+    "npm:pi-lens",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@narumitw/pi-plan-mode"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:awesome-pi-themes\",\"scope\":\"user\"}": "1.2.19",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-mcp-adapter\",\"scope\":\"user\"}": "7.0.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.6.1",
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.66.2"
+  },
+  "extensions": [
+    "-builtin:mcp"
+  ]
+}
